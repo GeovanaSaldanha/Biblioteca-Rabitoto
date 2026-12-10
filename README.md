@@ -126,12 +126,10 @@ O código síncrono é executado primeiro. Após sua conclusão, o JavaScript pr
 ## Capturas de tela
 
 ### Tema claro
-
-![Biblioteca Rabitotó - Tema escuro](screenshots/Light.jpeg)
+![Tema claro](screenshots/Light.jpeg)
 
 ### Tema escuro
-
-![Biblioteca Rabitotó - Tema escuro](screenshots/Dark.jpeg)
+![Tema escuro](screenshots/Dark.jpeg)
 
 ## Commits
 
