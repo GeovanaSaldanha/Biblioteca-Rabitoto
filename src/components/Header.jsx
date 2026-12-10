@@ -13,7 +13,7 @@ function Header({libraryName, handleToggleTheme, isDarkMode, borrowedBooks }){
                   >
                     {isDarkMode ? "Ativar tema claro" : "Ativar tema escuro"}
                   </Button>
-                <p className="mb-4 font-mediu">
+                <p className="mb-4 font-medium">
                   Empréstimos ({borrowedBooks.length})
                 </p>
                 </header>
